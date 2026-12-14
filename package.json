@@ -1,0 +1,24 @@
+{
+  "name": "topic-12-koa-demo",
+  "private": true,
+  "description": "Demo examples for the Sprint 13 lecture: Koa.js",
+  "scripts": {
+    "10": "node examples/10-error-json.js",
+    "11": "node examples/11-router.js",
+    "01": "node examples/01-hello.js",
+    "02": "node examples/02-cascade.js",
+    "03": "node examples/03-cascade-order.js",
+    "04": "node examples/04-next-without-await.js",
+    "05": "node examples/05-request-info.js",
+    "06": "node examples/06-status-body.js",
+    "07": "node examples/07-state.js",
+    "08": "node examples/08-cookies.js",
+    "09": "node examples/09-errors.js",
+    "practice": "node practice/rooms.js"
+  },
+  "dependencies": {
+    "@koa/bodyparser": "^6.1.0",
+    "@koa/router": "^15.7.0",
+    "koa": "^3.3.0"
+  }
+}
